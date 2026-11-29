@@ -15,7 +15,7 @@ NODE
     ./node_modules/.bin/prisma generate
     ./node_modules/.bin/prisma migrate deploy
     if [ "${RUN_SEED:-false}" = true ]; then
-        FOODJET_PRIVATE_SEED=true node prisma/seed.js
+        node prisma/seed.js
     fi
     npm prune --omit=dev --ignore-scripts --no-audit --no-fund
 )
